@@ -290,7 +290,7 @@ location.href=url;}});
 [['td',t/86400],['th',t/3600%24],['tm',t/60%60],['ts',t%60]].forEach(function(u){document.getElementById(u[0]).textContent=Math.floor(u[1])});
 if(t)setTimeout(tick,1000);else document.getElementById('cd').textContent='Tournament time!'})();
 // Supabase settings: fill both to enable admin approval
-var SB_URL='',SB_KEY='';
+var SB_URL='https://mhjfqluzolvcqvkxlkvv.supabase.co',SB_KEY='sb_publishable_MprCSTdf4gjB0ql87A-3Pw_waPJyWo8';
 var $=function(i){return document.getElementById(i)},f=$('reg'),fab=document.querySelector('.fab'),cards=[].slice.call(f.querySelectorAll('.pc')),payc=cards[cards.length-1],data=null,timer;
 function mem(v){try{if(v===undefined)return JSON.parse(localStorage.getItem('lmc'));localStorage.setItem('lmc',JSON.stringify(v))}catch(e){}return null}
 var last=mem();
